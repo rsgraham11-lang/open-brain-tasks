@@ -2,7 +2,7 @@
 const PROJECT = 'https://dvneqhqogfndquvwapho.supabase.co';
 const PUBLISHABLE = 'sb_publishable_CjXgPDFxxrv5hXBQHmuNrg_iFLck9gc';
 // Only manually registered OAuth clients may be approved.
-const APPROVED_CLIENTS = Object.freeze({'dd9a63cf-3472-4c84-b348-68426b1c4914': Object.freeze({name:'Claude',redirect:'https://claude.ai/api/mcp/auth_callback'})});
+const APPROVED_CLIENTS = Object.freeze({'dd9a63cf-3472-4c84-b348-68426b1c4914': Object.freeze({name:'Claude',redirect:'https://claude.ai/api/mcp/auth_callback'}), 'e9fc5c8e-4c6d-4eb2-8ea6-6b117cc1db8a': Object.freeze({name:'ChatGPT Business',redirect:'https://chatgpt.com/connector/oauth/80qRTCl0RxoD'})});
 const el = id => document.getElementById(id);
 const status = msg => { el('status').textContent = msg; };
 const show = (id, value) => { el(id).hidden = !value; };
