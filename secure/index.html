@@ -9,7 +9,7 @@
   <title>Open Brain Tasks | Secure preview</title>
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20270101-signin">
   <script defer src="../auth/supabase.js"></script>
   <script type="module" src="js/app.js"></script>
 </head>
@@ -47,7 +47,7 @@
     <p>Sign in with an email code. On a personal device, choose to stay signed in for up to 14 days. Leave the box unchecked on a shared computer.</p>
     <p id="auth-status" role="status" aria-live="polite"></p>
     <form id="email-form"><label for="login-email">Email address</label><input id="login-email" type="email" autocomplete="email" maxlength="254" required><button class="primary" type="submit">Send sign-in code</button></form>
-    <form id="otp-form" hidden><label for="login-otp">Email verification code</label><input id="login-otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required><label><input id="trust-device" type="checkbox"> Trust this device for 14 days</label><button class="primary" type="submit">Verify code</button></form>
+    <form id="otp-form" hidden><label for="login-otp">Email verification code</label><input id="login-otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required><label class="trust-device" for="trust-device"><input id="trust-device" type="checkbox"><span>Trust this device for 14 days</span></label><button class="primary" type="submit">Verify code</button></form>
   </div>
 </dialog>
 </body>
