@@ -64,7 +64,7 @@ async function withGlobalErrors(promise) {
 // ---------- loading ----------
 
 async function refresh() {
-  if (!accessToken()) {
+  if (!await accessToken()) {
     state.tasks = []; state.tags = []; render();
     showSignIn();
     return;

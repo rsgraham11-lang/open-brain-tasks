@@ -1,4 +1,4 @@
-// Thin client for the Open Brain task routes. Every request sends the current in-memory user access token.
+// Thin client for the Open Brain task routes. Every request sends the current short-lived user access token.
 
 export class ApiError extends Error {
   constructor(status, message) {
@@ -17,7 +17,7 @@ export class AuthError extends ApiError {
 
 export function createApi(baseUrl, getKey, fetchFn = (url, init) => fetch(url, init)) {
   async function request(method, path, body) {
-    const token = getKey();
+    const token = await getKey();
     if (!token) throw new AuthError();
     const headers = { Authorization: `Bearer ${token}` };
     const init = { method, headers, cache: "no-store" };

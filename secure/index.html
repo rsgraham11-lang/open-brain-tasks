@@ -44,10 +44,10 @@
   <dialog id="sign-in-dialog" aria-labelledby="sign-in-title">
   <div class="dialog-inner">
     <h2 id="sign-in-title">Secure Open Brain sign-in</h2>
-    <p>This preview uses an email code, not your old app key. Closing or reloading this page ends the local session.</p>
+    <p>Sign in with an email code. On a personal device, choose to stay signed in for up to 14 days. Leave the box unchecked on a shared computer.</p>
     <p id="auth-status" role="status" aria-live="polite"></p>
     <form id="email-form"><label for="login-email">Email address</label><input id="login-email" type="email" autocomplete="email" maxlength="254" required><button class="primary" type="submit">Send sign-in code</button></form>
-    <form id="otp-form" hidden><label for="login-otp">Email verification code</label><input id="login-otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required><button class="primary" type="submit">Verify code</button></form>
+    <form id="otp-form" hidden><label for="login-otp">Email verification code</label><input id="login-otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required><label><input id="trust-device" type="checkbox"> Trust this device for 14 days</label><button class="primary" type="submit">Verify code</button></form>
   </div>
 </dialog>
 </body>
