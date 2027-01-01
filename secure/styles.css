@@ -231,3 +231,28 @@ dialog h2 { margin: 0 0 12px; font-size: 1.15rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; margin-top: 8px; }
 .actions .danger { margin-right: auto; }
 .hint { font-size: 0.9rem; color: var(--muted); }
+
+/* Secure sign-in: stack fields and actions; keep the checkbox native and inline. */
+#sign-in-dialog form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+#sign-in-dialog form + form { margin-top: 16px; }
+#sign-in-dialog form > button { align-self: flex-start; margin-top: 4px; }
+#sign-in-dialog .trust-device {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--tap);
+  cursor: pointer;
+}
+#trust-device {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  min-height: 22px;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--accent);
+}
